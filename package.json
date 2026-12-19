@@ -1,0 +1,13 @@
+{
+  "name": "ayaae-website",
+  "version": "1.0.0",
+  "description": "Business website for Abdullateef Yusuf Ajelende Agricultural Enterprises (Yankura Market, Nigeria)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

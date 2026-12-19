@@ -1,0 +1,16 @@
+{
+  "name": "Abdullateef Yusuf Ajelende Agricultural Enterprises",
+  "short_name": "AYAAE",
+  "description": "Dealer and distributor of agricultural machines, diesel engines, rice mills, grinding mills, rice hullers, and spare parts at Yankura Market, Nigeria.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#133f2b",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

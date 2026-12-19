@@ -1,0 +1,7 @@
+# robots.txt for Abdullateef Yusuf Ajelende Agricultural Enterprises
+# Update the Sitemap URL below with your live domain name after deployment.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DOMAIN.example/sitemap.xml
